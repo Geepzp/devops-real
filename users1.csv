@@ -1,0 +1,5 @@
+username,fullname,group,action
+john,John Smith,developers,create
+mary,Mary James,devops,create
+david,David Brown,support,create
+peter,Peter Johnson,developers,create
